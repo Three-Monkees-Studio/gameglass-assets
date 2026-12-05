@@ -1,0 +1,91 @@
+{
+  "asset_type": "Star Citizen manufacturer logo library",
+  "image_size": [
+    512,
+    256
+  ],
+  "transparent": true,
+  "manufacturers": [
+    {
+      "id": "aegis",
+      "name": "Aegis Dynamics",
+      "light_png": "logos/aegis.png",
+      "original_png": "logos/original/aegis.png",
+      "light_svg": "logos/aegis.svg",
+      "original_svg": "logos/original/aegis.svg",
+      "source": "https://raw.githubusercontent.com/The-Star-Citizen-Wikis/star-citizen-assets/main/logos/sc-logo-aegis.svg"
+    },
+    {
+      "id": "anvil-aerospace",
+      "name": "Anvil Aerospace",
+      "light_png": "logos/anvil-aerospace.png",
+      "original_png": "logos/original/anvil-aerospace.png",
+      "light_svg": "logos/anvil-aerospace.svg",
+      "original_svg": "logos/original/anvil-aerospace.svg",
+      "source": "https://raw.githubusercontent.com/The-Star-Citizen-Wikis/star-citizen-assets/main/logos/sc-logo-anvil-aerospace.svg"
+    },
+    {
+      "id": "argo-astronautics",
+      "name": "ARGO Astronautics",
+      "light_png": "logos/argo-astronautics.png",
+      "original_png": "logos/original/argo-astronautics.png",
+      "light_svg": "logos/argo-astronautics.svg",
+      "original_svg": "logos/original/argo-astronautics.svg",
+      "source": "https://raw.githubusercontent.com/The-Star-Citizen-Wikis/star-citizen-assets/main/logos/sc-logo-argo-astronautics.svg"
+    },
+    {
+      "id": "consolidated-outland",
+      "name": "Consolidated Outland",
+      "light_png": "logos/consolidated-outland.png",
+      "original_png": "logos/original/consolidated-outland.png",
+      "light_svg": "logos/consolidated-outland.svg",
+      "original_svg": "logos/original/consolidated-outland.svg",
+      "source": "https://raw.githubusercontent.com/The-Star-Citizen-Wikis/star-citizen-assets/main/logos/sc-logo-consolidated-outland.svg"
+    },
+    {
+      "id": "crusader",
+      "name": "Crusader Industries",
+      "light_png": "logos/crusader.png",
+      "original_png": "logos/original/crusader.png",
+      "light_svg": "logos/crusader.svg",
+      "original_svg": "logos/original/crusader.svg",
+      "source": "https://raw.githubusercontent.com/The-Star-Citizen-Wikis/star-citizen-assets/main/logos/sc-logo-crusader.svg"
+    },
+    {
+      "id": "drake",
+      "name": "Drake Interplanetary",
+      "light_png": "logos/drake.png",
+      "original_png": "logos/original/drake.png",
+      "light_svg": "logos/drake.svg",
+      "original_svg": "logos/original/drake.svg",
+      "source": "https://raw.githubusercontent.com/The-Star-Citizen-Wikis/star-citizen-assets/main/logos/sc-logo-drake.svg"
+    },
+    {
+      "id": "misc",
+      "name": "MISC",
+      "light_png": "logos/misc.png",
+      "original_png": "logos/original/misc.png",
+      "light_svg": "logos/misc.svg",
+      "original_svg": "logos/original/misc.svg",
+      "source": "https://raw.githubusercontent.com/The-Star-Citizen-Wikis/star-citizen-assets/main/logos/sc-logo-misc.svg"
+    },
+    {
+      "id": "origin",
+      "name": "Origin Jumpworks",
+      "light_png": "logos/origin.png",
+      "original_png": "logos/original/origin.png",
+      "light_svg": "logos/origin.svg",
+      "original_svg": "logos/original/origin.svg",
+      "source": "https://raw.githubusercontent.com/The-Star-Citizen-Wikis/star-citizen-assets/main/logos/sc-logo-origin.svg"
+    },
+    {
+      "id": "rsi",
+      "name": "Roberts Space Industries",
+      "light_png": "logos/rsi.png",
+      "original_png": "logos/original/rsi.png",
+      "light_svg": "logos/rsi.svg",
+      "original_svg": "logos/original/rsi.svg",
+      "source": "https://raw.githubusercontent.com/The-Star-Citizen-Wikis/star-citizen-assets/main/logos/sc-logo-rsi.svg"
+    }
+  ]
+}
