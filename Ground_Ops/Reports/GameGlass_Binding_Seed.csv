@@ -1,0 +1,7 @@
+﻿Slot,Telemetry_Path,Observed_Display_Value,Asset_Path,Status
+Undersuit,star-citizen.player.loadout.armor.suit.value,TCS-4 Undersuit,Undersuits/TCS-4_Undersuit_Black_Grey.png,Selected by user; exact observed value; test in Forge
+Helmet,star-citizen.player.loadout.armor.helmet.value,Morozov-SH Helmet,Helmets/Morozov-SH_Helmet.png,Matched equipment thumbnail; not an aligned character overlay
+Core,,Morozov-SH Core,Core/Morozov-SH_Core.png,Matched equipment thumbnail; not an aligned character overlay
+Arms,,Morozov-SH Arms,Arms/Morozov-SH_Arms.png,Matched equipment thumbnail; not an aligned character overlay
+Legs,,Morozov-SH Legs,Legs/Morozov-SH_Legs.png,Matched equipment thumbnail; not an aligned character overlay
+Backpack,,Pembroke Backpack,Backpacks/Pembroke_Backpack.png,Matched equipment thumbnail; not an aligned character overlay
